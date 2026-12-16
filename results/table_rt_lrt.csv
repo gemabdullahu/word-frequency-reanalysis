@@ -1,0 +1,8 @@
+"Effect","df","Chisq","p.value"
+"task",1,"26.55 ***","<.001"
+"frequency",1,"35.95 ***","<.001"
+"density",1,"2.54",".111"
+"task:frequency",1,"0.01",".944"
+"task:density",1,"0.01",".905"
+"frequency:density",1,"1.22",".270"
+"task:frequency:density",1,"0.19",".665"
